@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libnetfilter_queue:libnetfilter_queue:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "libmnl-devel",
+      "libnfnetlink-devel",
+      "linux-api-headers"
+    ],
+    "Requires": [
+      "libmnl-devel",
+      "libnetfilter_queue = 1.0.5-1",
+      "libnfnetlink-devel",
+      "linux-api-headers"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libnetfilter_queue@1.0.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "e33f3443eb41a13b6f94ee025feb914025928790f21b3eed124cb59bd72f5c19",
+  "metadata_format": 2,
+  "package_dir": "libnetfilter_queue",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libnetfilter_queue.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libnetfilter_queue-1.0.5.tar.bz2",
+        "gost12": "e58ed2d58e6b42605774aacf6679887e15527ff39b711efe043dfd41d60fcd9c",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libnetfilter_queue-1.0.5.tar.bz2",
+        "remote_url": "http://www.netfilter.org/projects/libnetfilter_queue/files/libnetfilter_queue-1.0.5.tar.bz2",
+        "sha256": "f9ff3c11305d6e03d81405957bdc11aea18e0d315c3e3f48da53a24ba251b9f5",
+        "size": 313856,
+        "token": "http://www.netfilter.org/projects/libnetfilter_queue/files/libnetfilter_queue-1.0.5.tar.bz2",
+        "wanted": "libnetfilter_queue-1.0.5.tar.bz2"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.0.5-1",
+    "gost12": "8c135b122c0632a32229817534f69eff49ccc28e67ddde585d7384b239ce42d5",
+    "license": "GPL-2.0-only",
+    "name_tag": "libnetfilter_queue",
+    "preprocessed_sha256": "63449df31eaa7f18c826cbba447ce8eb3ffb53a0d20bc4c9d05398d55aad5616",
+    "release": "1",
+    "sha256": "de764fe1f0ab1c95c605907d3325fcf3ef0f7a47499f0d7296584782f84068df",
+    "summary": "Library for working with Netfilter packet queues",
+    "url": "http://www.netfilter.org/projects/libnetfilter_queue/index.html",
+    "version": "1.0.5"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.netfilter.org"
+    ]
+  }
+}

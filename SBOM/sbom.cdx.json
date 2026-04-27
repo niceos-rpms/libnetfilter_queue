@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.netfilter.org/projects/libnetfilter_queue/index.html"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "libnetfilter_queue",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libnetfilter_queue"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.0.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "de764fe1f0ab1c95c605907d3325fcf3ef0f7a47499f0d7296584782f84068df"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e33f3443eb41a13b6f94ee025feb914025928790f21b3eed124cb59bd72f5c19"
+        }
+      ],
+      "purl": "pkg:rpm/libnetfilter_queue@1.0.5-1",
+      "type": "library",
+      "version": "1.0.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f9ff3c11305d6e03d81405957bdc11aea18e0d315c3e3f48da53a24ba251b9f5"
+        }
+      ],
+      "name": "libnetfilter_queue-1.0.5.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://www.netfilter.org/projects/libnetfilter_queue/files/libnetfilter_queue-1.0.5.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libnetfilter_queue-1.0.5.tar.bz2"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.netfilter.org/projects/libnetfilter_queue/index.html"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "libnetfilter_queue",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libnetfilter_queue"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.0.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "de764fe1f0ab1c95c605907d3325fcf3ef0f7a47499f0d7296584782f84068df"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e33f3443eb41a13b6f94ee025feb914025928790f21b3eed124cb59bd72f5c19"
+        }
+      ],
+      "purl": "pkg:rpm/libnetfilter_queue@1.0.5-1",
+      "type": "library",
+      "version": "1.0.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
